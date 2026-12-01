@@ -1,0 +1,29 @@
+{
+  "domain": "alder-plinth.example",
+  "values": {
+    "name": "Alder & Plinth Flooring",
+    "timeZone": "America/Denver",
+    "description": "Hardwood, luxury vinyl, and wool carpets laid by our Denver crew. Take boards home free and request an in-home measure first.",
+    "headline": "Honest boards underfoot. Measured in your own light.",
+    "introduction": "Oak planks, waterproof tiles, and tufted wool carpets brought to your home first, then fitted by our café-street installers.",
+    "email": "hello@alder-plinth.example",
+    "phone": "+1 303 555 0148",
+    "serviceArea": "Denver & Front Range towns within 40 miles",
+    "address": {
+      "streetAddress": "1482 Wazee Street",
+      "addressLocality": "Denver",
+      "addressRegion": "CO",
+      "postalCode": "80202",
+      "addressCountry": "US"
+    },
+    "hours": {
+      "monday": "09:00–17:30",
+      "tuesday": "09:00–17:30",
+      "wednesday": "09:00–17:30",
+      "thursday": "09:00–17:30",
+      "friday": "09:00–16:00",
+      "saturday": "",
+      "sunday": ""
+    }
+  }
+}

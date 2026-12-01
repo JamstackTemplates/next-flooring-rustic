@@ -1,0 +1,22 @@
+{
+  "templateId": "next-flooring-rustic",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "fullPage": false,
+  "captures": [
+    {
+      "mode": "light",
+      "sha256": "7fc0acc27d79333fd23d71d27b266f04670cefbccb276032f6ed00d678f017ec",
+      "file": "jamstacks/home-light.jpg",
+      "bytes": 166505
+    },
+    {
+      "mode": "dark",
+      "sha256": "cc185417a8f9debd6ed88075da424a10f86c8252885631843dabf5e4c95a1007",
+      "file": "jamstacks/home-dark.jpg",
+      "bytes": 169648
+    }
+  ]
+}

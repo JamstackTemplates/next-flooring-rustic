@@ -1,0 +1,23 @@
+{
+  "name": "Juniper & Joist Flooring",
+  "description": "A rustic flooring-showroom theme: a peg rail of sample boards that re-lays the floor of a drawn room in timber, vinyl or carpet, floors hung as sample boards with kraft swing tags and guide prices per m², a material and samples filter, finished rooms pinned to a site board, a free-sample satchel guide, a tape-measure walk through measure day, showroom hours with an open-now line, map and a Jamstacks contact component for measure and sample enquiries.",
+  "tech": "next",
+  "type": "flooring",
+  "style": "rustic",
+  "internal": false,
+  "components": [
+    "support-form"
+  ],
+  "configFile": "site.config.json",
+  "screenshots": {
+    "light": "jamstacks/home-light.jpg",
+    "dark": "jamstacks/home-dark.jpg",
+    "theme": {
+      "strategy": "media"
+    }
+  },
+  "setup": {
+    "path": "jamstacks/setup.json",
+    "sha256": "0faa769e57ef6e5b3030b9e892815305990faef368414cc1fdc1efe9a9772df1"
+  }
+}
